@@ -111,9 +111,4 @@ With PostgreSQL 16 (or pgAdmin 4 Query Tool), in a database you can reset:
   - it marks every column `NOT NULL` and as identity, which the SQL does not do.
   The diagram above follows the SQL. The `.pgerd` file was left unchanged.
 - The sample data includes first names of reviewers.
-- License: **pending** (not chosen by the owner).
 
-## Proposed repository metadata (not applied)
-
-- Description: `PL/pgSQL restaurant review schema with sample data and a renumbering trigger`
-- Topics: `postgresql`, `plpgsql`, `sql`, `database-schema`, `triggers`

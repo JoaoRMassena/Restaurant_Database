@@ -111,9 +111,4 @@ Com PostgreSQL 16 (ou o Query Tool do pgAdmin 4), em um banco que você possa re
   - marca todas as colunas como `NOT NULL` e com identity, o que o SQL não faz.
   O diagrama acima segue o SQL. O arquivo `.pgerd` foi mantido sem alterações.
 - Os dados de exemplo incluem primeiros nomes de quem avaliou.
-- Licença: **pendente** (não escolhida pelo dono).
 
-## Metadados propostos para o repositório (não aplicados)
-
-- Descrição: `PL/pgSQL restaurant review schema with sample data and a renumbering trigger`
-- Topics: `postgresql`, `plpgsql`, `sql`, `database-schema`, `triggers`
